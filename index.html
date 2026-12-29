@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New Life Sangam</title>
+<meta name="description" content="New Life Sangam: member savings, fair loans, EMI and eligibility calculators, and audited accounts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--BODY-START-->
+<div class="utility">
+  <div class="wrap util-row">
+    <span><span class="dot" aria-hidden="true"></span>Next meeting: <strong id="nextMeeting">5th of every month</strong> · 10:00 AM</span>
+    <span class="util-hide">Rates effective 1 April 2026</span>
+    <span>Helpline: <span class="mono"><span class="ph">[Phone]</span></span></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="New Life Sangam home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" class="mark-ring"/>
+        <path d="M20 31V18" class="mark-stem"/>
+        <path d="M20 21c-6 0-9-4-9-9 6 0 9 4 9 9z" class="mark-leaf"/>
+        <path d="M20 18c0-5 3-8 9-8 0 5-3 8-9 8z" class="mark-leaf2"/>
+      </svg>
+      <span class="brand-text"><strong>New Life</strong><span>Savings &amp; Credit Sangam</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#savings">Savings</a>
+      <a href="#loans">Loans</a>
+      <a href="#tools">Calculators</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#notices">Notices</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Community savings and credit · Tamil Nadu</p>
+        <h1>Save together.<br>Borrow fairly.<br><span class="grad-text">Grow together.</span></h1>
+        <p class="lead"><span class="lead-name">New Life Sangam</span> is a member-owned savings and credit group. Members pool small monthly savings, lend to each other at fair interest, and every rupee is recorded in audited, double-entry books.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#loans">View loan rates</a>
+          <a class="btn" href="#tools">Check your eligibility</a>
+        </div>
+        <ul class="badges" aria-label="Highlights">
+          <li>Audited every year</li>
+          <li>Double-entry books</li>
+          <li>Reducing-balance interest</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <aside class="dash" aria-label="Sangam at a glance">
+          <div class="dash-bar">
+            <i></i><i></i><i></i>
+            <span class="t">Sangam passbook</span>
+            <span class="reg mono">Reg. No. <span class="ph">[to be filled]</span></span>
+          </div>
+          <div class="dash-body">
+            <div class="dash-title"><span>One member's savings at ₹200 / month</span><span class="tag">Example</span></div>
+            <div class="bars" role="img" aria-label="Savings grow from ₹1,200 after 6 months to ₹12,000 after 5 years">
+              <div><b>₹1,200</b><i style="--p:10"></i><span>6 mo</span></div>
+              <div><b>₹2,400</b><i style="--p:20"></i><span>1 yr</span></div>
+              <div><b>₹4,800</b><i style="--p:40"></i><span>2 yrs</span></div>
+              <div><b>₹7,200</b><i style="--p:60"></i><span>3 yrs</span></div>
+              <div><b>₹12,000</b><i style="--p:100"></i><span>5 yrs</span></div>
+            </div>
+            <dl class="pb-rows">
+              <div><dt>Members</dt><dd class="mono">15</dd></div>
+              <div><dt>Monthly saving</dt><dd class="mono">₹200</dd></div>
+              <div><dt>Loan rates from</dt><dd class="mono">1.00% p.m.</dd></div>
+              <div><dt>Interest method</dt><dd>Reducing balance</dd></div>
+              <div><dt>Financial year</dt><dd>1 April – 31 March</dd></div>
+              <div><dt>Bank linkage</dt><dd><span class="ph">[Bank, Branch]</span></dd></div>
+            </dl>
+          </div>
+          <p class="pb-foot">Books closed and signed at every monthly meeting. Audited once a year.</p>
+        </aside>
+
+        <div class="mob" aria-label="Member passbook example">
+          <div class="mob-screen">
+            <div class="mob-status"><span>9:41</span><i></i><span>●●●</span></div>
+            <div class="mob-head"><small>Member passbook</small><strong>New Life Sangam</strong></div>
+            <div class="mob-card"><small>Your savings</small><strong class="mono">₹2,400</strong><span>After 1 year at ₹200 / month</span></div>
+            <ul class="mob-list">
+              <li><span>Loan limit</span><b class="mono">₹9,600</b></li>
+              <li><span>Next meeting</span><b id="mobMeet">5th</b></li>
+              <li><span>Repayment</span><b class="mono">97.8%</b></li>
+            </ul>
+            <p class="mob-note">Example figures</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats" aria-label="Key figures">
+        <div><span>Members' savings</span><strong class="mono">₹36,000</strong></div>
+        <div><span>Loans outstanding</span><strong class="mono">₹2,08,640</strong></div>
+        <div><span>Loans given to date</span><strong class="mono">₹2,90,000</strong></div>
+        <div><span>Repayment rate</span><strong class="mono">97.8%</strong></div>
+      </div>
+      <p class="stats-note">As at 31 March. Example figures; replace with audited numbers.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">About the sangam</p>
+        <h2>Owned by its members, run by its members</h2>
+        <p>New Life Sangam is a group of members from the same village who meet every month, save a fixed amount, and lend that money to each other. With a steady record, the sangam borrows from a bank under the SHG–Bank Linkage Programme and lends that money on to members too. All surplus stays with the members.</p>
+      </div>
+
+      <h3 class="sub">The five rules we follow <span class="muted">(Panchasutra)</span></h3>
+      <ol class="rules">
+        <li><strong>Regular meetings</strong><span>Every month, with an attendance register and written minutes.</span></li>
+        <li><strong>Regular savings</strong><span>Every member saves the agreed amount at every meeting.</span></li>
+        <li><strong>Internal lending</strong><span>Loans come from the sangam's own fund, approved by the members.</span></li>
+        <li><strong>Timely repayment</strong><span>Instalments paid on the due date keep money free for the next member.</span></li>
+        <li><strong>Up-to-date books</strong><span>All registers are written at the meeting and checked by members.</span></li>
+      </ol>
+
+      <div class="cards2">
+        <article class="panel">
+          <h3>Office bearers</h3>
+          <div class="tbl-wrap">
+            <table class="compact">
+              <tbody>
+                <tr><td>President</td><td><span class="ph">[Name]</span><br><span class="muted">Chairs meetings, signs loan sanctions and bank documents</span></td></tr>
+                <tr><td>Secretary</td><td><span class="ph">[Name]</span><br><span class="muted">Minutes, attendance register, resolutions</span></td></tr>
+                <tr><td>Treasurer</td><td><span class="ph">[Name]</span><br><span class="muted">Cash book, bank deposits, member passbooks</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Term of office: 2 years. Bank withdrawals need any two of the three signatures.</p>
+        </article>
+        <article class="panel">
+          <h3>Committees</h3>
+          <div class="tbl-wrap">
+            <table class="compact">
+              <tbody>
+                <tr><td>Loan committee</td><td>3 members<br><span class="muted">Checks applications, eligibility and guarantors before the meeting votes</span></td></tr>
+                <tr><td>Recovery committee</td><td>2 members + guarantors<br><span class="muted">Follows up overdue instalments, home visits</span></td></tr>
+                <tr><td>Internal audit</td><td>2 members (not office bearers)<br><span class="muted">Checks cash book against passbook every quarter</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAVINGS -->
+  <section id="savings" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Savings</p>
+        <h2>Small, regular, and recorded in your passbook</h2>
+        <p>Savings are the base of the sangam. Every deposit is written in the sangam's savings ledger and in the member's own passbook at the same meeting, and deposited in the bank within 3 days.</p>
+      </div>
+      <div class="cards3">
+        <article class="product">
+          <h3>Compulsory monthly saving</h3>
+          <p class="big mono">₹200 <small>/ month</small></p>
+          <ul>
+            <li>Paid at the monthly meeting</li>
+            <li>Late fine: ₹10 per month</li>
+            <li>Returned in full on exit, after any loan is cleared</li>
+          </ul>
+        </article>
+        <article class="product">
+          <h3>Voluntary saving</h3>
+          <p class="big mono">Any amount</p>
+          <ul>
+            <li>Over and above the compulsory saving</li>
+            <li>Withdrawable with one month's notice</li>
+            <li>Shown separately in the savings ledger</li>
+          </ul>
+        </article>
+        <article class="product">
+          <h3>Share of surplus</h3>
+          <p class="big mono">Yearly</p>
+          <ul>
+            <li>Loan interest is the sangam's income</li>
+            <li>After expenses and provisions, surplus is shared or added to the fund</li>
+            <li>Decided at the annual general meeting in April</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="sub">What regular saving builds</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Saving for</th><th class="n">Your savings at ₹200 / month</th><th class="n">Internal loan limit (4× savings)</th><th>Loans open to you</th></tr></thead>
+          <tbody>
+            <tr><td>6 months</td><td class="n">₹1,200</td><td class="n">₹4,800</td><td>Emergency</td></tr>
+            <tr><td>1 year</td><td class="n">₹2,400</td><td class="n">₹9,600</td><td>Emergency, Education</td></tr>
+            <tr><td>2 years</td><td class="n">₹4,800</td><td class="n">₹19,200</td><td>Emergency, Education, Income generation</td></tr>
+            <tr><td>3 years</td><td class="n">₹7,200</td><td class="n">₹28,800</td><td>All, including bank-linkage loans</td></tr>
+            <tr><td>5 years</td><td class="n">₹12,000</td><td class="n">₹48,000</td><td>All</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Savings shown without share of surplus. Each loan is also capped at its own maximum amount.</p>
+    </div>
+  </section>
+
+  <!-- LOANS -->
+  <section id="loans" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Loans</p>
+        <h2>Loan products and interest rates</h2>
+        <p>Every loan is approved by the members at a meeting and recorded as a resolution. Interest is charged on the reducing balance, so you pay interest only on what you still owe.</p>
+      </div>
+      <div class="tbl-wrap">
+        <table class="rates">
+          <thead>
+            <tr><th>Loan</th><th>Purpose</th><th class="n">Amount</th><th class="n">Interest</th><th class="n">Per year</th><th class="n">Max tenure</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Emergency</strong></td><td>Medical, funeral, urgent household need</td><td class="n">Up to ₹5,000</td><td class="n">1.00% p.m.</td><td class="n">12%</td><td class="n">6 months</td></tr>
+            <tr><td><strong>Education</strong></td><td>School and college fees, books, uniforms</td><td class="n">Up to ₹20,000</td><td class="n">1.25% p.m.</td><td class="n">15%</td><td class="n">10 months</td></tr>
+            <tr><td><strong>Income generation</strong></td><td>Dairy cattle, tailoring, petty shop, farm inputs</td><td class="n">Up to ₹50,000</td><td class="n">1.50% p.m.</td><td class="n">18%</td><td class="n">18 months</td></tr>
+            <tr><td><strong>Bank-linkage</strong></td><td>Larger business needs, from the sangam's bank loan</td><td class="n">Up to ₹1,00,000</td><td class="n">1.50% p.m.</td><td class="n">18%</td><td class="n">24 months</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Rates effective 1 April 2026, fixed by resolution and reviewed at each annual general meeting. No processing fee on internal loans.</p>
+
+      <h3 class="sub">How a loan is approved</h3>
+      <ol class="process">
+        <li><strong>Apply</strong><span>Written application with purpose, amount and two guarantors.</span><em>Day 0</em></li>
+        <li><strong>Committee check</strong><span>Loan committee checks savings, attendance and repayment record.</span><em>Within 7 days</em></li>
+        <li><strong>Meeting vote</strong><span>Members approve at the monthly meeting; resolution written in minutes.</span><em>Next meeting</em></li>
+        <li><strong>Disbursal</strong><span>Paid by cheque or bank transfer; loan ledger and passbook updated.</span><em>Within 3 days</em></li>
+        <li><strong>Repay</strong><span>Monthly EMI at each meeting, receipt issued for every payment.</span><em>Monthly</em></li>
+      </ol>
+
+      <div class="cards2">
+        <article class="panel">
+          <h3>Who can borrow</h3>
+          <ul class="ticks">
+            <li>Member for at least 6 months</li>
+            <li>Regular savings with no missed months</li>
+            <li>At least 80% meeting attendance</li>
+            <li>No overdue instalment on any earlier loan</li>
+            <li>Loan up to 4 times own savings, within the product limit</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Documents needed</h3>
+          <ul class="ticks">
+            <li>Member passbook</li>
+            <li>Aadhaar card copy</li>
+            <li>Written loan application stating purpose</li>
+            <li>Two member guarantors from the sangam</li>
+            <li>For bank-linkage loans: bank KYC form and photo</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="sub">If an instalment is late</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Days overdue</th><th>Classification</th><th>Action by the sangam</th><th class="n">Provision</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">0</td><td><span class="chip ok">Standard</span></td><td>None</td><td class="n">0%</td></tr>
+            <tr><td class="mono">1 – 30</td><td><span class="chip warn">Overdue</span></td><td>Reminder at the meeting, fine of ₹10 per week</td><td class="n">0%</td></tr>
+            <tr><td class="mono">31 – 90</td><td><span class="chip warn">Special watch</span></td><td>Home visit by recovery committee and guarantors; revised date fixed</td><td class="n">0%</td></tr>
+            <tr><td class="mono">Over 90</td><td><span class="chip bad">Non-performing</span></td><td>Recovered from guarantors and savings by resolution</td><td class="n">100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Calculators</p>
+        <h2>Plan your loan before you apply</h2>
+        <p>Both calculators use the sangam's own rules and the reducing-balance method.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Calculators">
+        <button class="tab" role="tab" id="t-emi" aria-controls="p-emi" aria-selected="true">EMI calculator</button>
+        <button class="tab" role="tab" id="t-elig" aria-controls="p-elig" aria-selected="false" tabindex="-1">Eligibility checker</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="p-emi" aria-labelledby="t-emi">
+        <div class="calc">
+          <form class="calc-form" id="emiForm" novalidate>
+            <label for="emiType">Loan type
+              <select id="emiType">
+                <option value="custom">Custom</option>
+                <option value="emergency">Emergency (1.00% p.m.)</option>
+                <option value="education">Education (1.25% p.m.)</option>
+                <option value="income" selected>Income generation (1.50% p.m.)</option>
+                <option value="bank">Bank-linkage (1.50% p.m.)</option>
+              </select>
+            </label>
+            <label for="emiAmt">Loan amount (₹)
+              <input id="emiAmt" type="number" inputmode="numeric" min="500" step="500" value="20000">
+            </label>
+            <label for="emiRate">Interest (% per month)
+              <input id="emiRate" type="number" inputmode="decimal" min="0" step="0.05" value="1.5">
+            </label>
+            <label for="emiMonths">Number of months
+              <input id="emiMonths" type="number" inputmode="numeric" min="1" max="60" step="1" value="12">
+            </label>
+            <p class="err" id="emiErr" hidden></p>
+          </form>
+          <div class="calc-out" aria-live="polite">
+            <div class="figs">
+              <div class="lead-fig"><span>Monthly EMI</span><strong class="mono" id="oEmi">–</strong></div>
+              <div><span>Total interest</span><strong class="mono" id="oInt">–</strong></div>
+              <div><span>Total repayment</span><strong class="mono" id="oTot">–</strong></div>
+              <div><span>Yearly rate</span><strong class="mono" id="oApr">–</strong></div>
+            </div>
+            <div class="split" aria-hidden="true"><span class="split-p" id="barP"></span><span class="split-i" id="barI"></span></div>
+            <p class="split-legend"><span class="key p"></span>Principal <span id="pctP" class="mono"></span><span class="key i"></span>Interest <span id="pctI" class="mono"></span></p>
+            <p class="compare" id="oCompare"></p>
+            <div class="tbl-wrap sched">
+              <table>
+                <thead><tr><th>Month</th><th class="n">EMI</th><th class="n">Principal</th><th class="n">Interest</th><th class="n">Balance</th></tr></thead>
+                <tbody id="oSched"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="p-elig" aria-labelledby="t-elig" hidden>
+        <div class="calc">
+          <form class="calc-form" id="eligForm" novalidate>
+            <label for="eType">Loan you want
+              <select id="eType">
+                <option value="emergency">Emergency</option>
+                <option value="education">Education</option>
+                <option value="income" selected>Income generation</option>
+                <option value="bank">Bank-linkage</option>
+              </select>
+            </label>
+            <label for="eMonths">Months as a member
+              <input id="eMonths" type="number" inputmode="numeric" min="0" step="1" value="26">
+            </label>
+            <label for="eSavings">Your total savings (₹)
+              <input id="eSavings" type="number" inputmode="numeric" min="0" step="100" value="5200">
+            </label>
+            <label for="eAttend">Meeting attendance (%)
+              <input id="eAttend" type="number" inputmode="numeric" min="0" max="100" step="1" value="90">
+            </label>
+            <label for="eOverdue">Any overdue instalment now?
+              <select id="eOverdue"><option value="no" selected>No</option><option value="yes">Yes</option></select>
+            </label>
+          </form>
+          <div class="calc-out" aria-live="polite">
+            <div class="verdict" id="eVerdict"></div>
+            <ul class="checklist" id="eChecks"></ul>
+            <div class="figs three">
+              <div class="lead-fig"><span>You can apply for up to</span><strong class="mono" id="eMax">–</strong></div>
+              <div><span>EMI over full tenure</span><strong class="mono" id="eEmi">–</strong></div>
+              <div><span>Rate and tenure</span><strong class="mono" id="eTerms">–</strong></div>
+            </div>
+            <p class="note">This is a guide. Final approval is by the members at the monthly meeting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCOUNTS -->
+  <section id="accounts" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Accounts and transparency</p>
+        <h2>Books, policies and financial statements</h2>
+        <p>For members, auditors, bank officers and accountants: how the sangam keeps its books, the key ratios, and the full set of year-end statements.</p>
+      </div>
+
+      <div class="cards2">
+        <article class="panel">
+          <h3>Books of account maintained</h3>
+          <div class="tbl-wrap">
+            <table class="compact">
+              <tbody>
+                <tr><td>Minutes book</td><td>Resolutions, loan sanctions, decisions</td></tr>
+                <tr><td>Attendance register</td><td>Member-wise, every meeting</td></tr>
+                <tr><td>Savings ledger</td><td>Member-wise savings and refunds</td></tr>
+                <tr><td>Loan ledger</td><td>Loan-wise disbursal, principal, interest, balance</td></tr>
+                <tr><td>Cash book</td><td>Receipts and payments, cash and bank columns</td></tr>
+                <tr><td>General ledger</td><td>All heads of account, double entry</td></tr>
+                <tr><td>Vouchers</td><td>Receipt, payment and contra, serially numbered per year</td></tr>
+                <tr><td>Bank passbook</td><td>Reconciled with the cash book every month</td></tr>
+                <tr><td>Member passbooks</td><td>Updated at each meeting, signed by Treasurer</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>Significant accounting policies</h3>
+          <ul class="ticks">
+            <li><strong>Basis:</strong> Double entry. Interest on bank loan on accrual; interest on member loans recognised on receipt.</li>
+            <li><strong>Financial year:</strong> 1 April to 31 March.</li>
+            <li><strong>Interest:</strong> Reducing balance, monthly on principal outstanding.</li>
+            <li><strong>Asset classification:</strong> Standard, Overdue (1–90 days), Non-performing (over 90 days).</li>
+            <li><strong>Provisioning:</strong> 100% on non-performing loans, charged to income and expenditure.</li>
+            <li><strong>Revolving fund:</strong> Government grant shown as a liability (sangam fund), not as income.</li>
+            <li><strong>Cash limit:</strong> Cash in hand not to exceed ₹2,000; the rest deposited within 3 days.</li>
+            <li><strong>Audit:</strong> Annual external audit, plus quarterly internal audit by members.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="example-note" role="note">
+        <strong>Example figures.</strong> The ratios and statements below show the format the sangam reports in, and they tally with each other. Replace them with audited figures before publishing.
+      </div>
+
+      <h3 class="sub">Key ratios <span class="muted">(as at 31 March)</span></h3>
+      <div class="ratios">
+        <div><span>Repayment rate</span><strong class="mono">97.8%</strong><em>Collected ÷ due</em><i class="meter" style="--v:97.8%"></i><b class="chip ok">Healthy · target ≥ 95%</b></div>
+        <div><span>Portfolio at risk, 30 days</span><strong class="mono">2.4%</strong><em>Loans overdue &gt; 30 days ÷ total outstanding</em><i class="meter" style="--v:2.4%"></i><b class="chip ok">Healthy · target ≤ 5%</b></div>
+        <div><span>Savings per member</span><strong class="mono">₹2,400</strong><em>Total savings ÷ 15 members</em><b class="chip ok">On track</b></div>
+        <div><span>Loan to savings</span><strong class="mono">5.8 : 1</strong><em>Loans outstanding ÷ members' savings</em><b class="chip warn">Watch · bank funded</b></div>
+        <div><span>Meeting attendance</span><strong class="mono">92%</strong><em>Average for the year</em><i class="meter" style="--v:92%"></i><b class="chip ok">Healthy · target ≥ 80%</b></div>
+        <div><span>Operating self-sufficiency</span><strong class="mono">193.6%</strong><em>Total income ÷ total expenditure</em><b class="chip ok">Self-sustaining</b></div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Financial statements">
+        <button class="tab" role="tab" id="t-bs" aria-controls="p-bs" aria-selected="true">Balance sheet</button>
+        <button class="tab" role="tab" id="t-ie" aria-controls="p-ie" aria-selected="false" tabindex="-1">Income &amp; expenditure</button>
+        <button class="tab" role="tab" id="t-rp" aria-controls="p-rp" aria-selected="false" tabindex="-1">Receipts &amp; payments</button>
+        <button class="tab" role="tab" id="t-lp" aria-controls="p-lp" aria-selected="false" tabindex="-1">Loan portfolio</button>
+        <button class="tab" role="tab" id="t-br" aria-controls="p-br" aria-selected="false" tabindex="-1">Bank reconciliation</button>
+      </div>
+
+      <div class="tabpanel stmt" role="tabpanel" id="p-bs" aria-labelledby="t-bs">
+        <header><p class="org">New Life Savings &amp; Credit Sangam</p><h3>Balance sheet as at 31 March</h3></header>
+        <div class="bs-grid">
+          <div class="tbl-wrap">
+            <table class="fin">
+              <thead><tr><th>Liabilities</th><th class="n">₹</th></tr></thead>
+              <tbody>
+                <tr><td>Members' savings</td><td class="n">36,000.00</td></tr>
+                <tr><td>Revolving fund (grant)</td><td class="n">15,000.00</td></tr>
+                <tr><td>Bank loan (SHG–bank linkage)</td><td class="n">1,62,410.00</td></tr>
+                <tr><td>Provision for non-performing loans</td><td class="n">0.00</td></tr>
+                <tr><td>Accumulated surplus</td><td class="n">12,145.00</td></tr>
+                <tr class="total"><td>Total</td><td class="n">2,25,555.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl-wrap">
+            <table class="fin">
+              <thead><tr><th>Assets</th><th class="n">₹</th></tr></thead>
+              <tbody>
+                <tr><td>Loans to members</td><td class="n">2,08,640.00</td></tr>
+                <tr><td>Balance with bank (SB account)</td><td class="n">15,915.00</td></tr>
+                <tr><td>Cash in hand</td><td class="n">1,000.00</td></tr>
+                <tr><td>&nbsp;</td><td class="n"></td></tr>
+                <tr><td>&nbsp;</td><td class="n"></td></tr>
+                <tr class="total"><td>Total</td><td class="n">2,25,555.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel stmt" role="tabpanel" id="p-ie" aria-labelledby="t-ie" hidden>
+        <header><p class="org">New Life Savings &amp; Credit Sangam</p><h3>Income and expenditure account for the year ended 31 March</h3></header>
+        <div class="bs-grid">
+          <div class="tbl-wrap">
+            <table class="fin">
+              <thead><tr><th>Expenditure</th><th class="n">₹</th></tr></thead>
+              <tbody>
+                <tr><td>Interest on bank loan</td><td class="n">11,720.00</td></tr>
+                <tr><td>Stationery, registers, passbooks</td><td class="n">650.00</td></tr>
+                <tr><td>Audit fee</td><td class="n">500.00</td></tr>
+                <tr><td>Travel to bank and block office</td><td class="n">100.00</td></tr>
+                <tr><td>Provision for non-performing loans</td><td class="n">0.00</td></tr>
+                <tr><td>Surplus carried to balance sheet</td><td class="n">12,145.00</td></tr>
+                <tr class="total"><td>Total</td><td class="n">25,115.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl-wrap">
+            <table class="fin">
+              <thead><tr><th>Income</th><th class="n">₹</th></tr></thead>
+              <tbody>
+                <tr><td>Interest on member loans</td><td class="n">22,860.00</td></tr>
+                <tr><td>Membership fees</td><td class="n">1,500.00</td></tr>
+                <tr><td>Fines and penalties</td><td class="n">340.00</td></tr>
+                <tr><td>Interest from bank (SB account)</td><td class="n">415.00</td></tr>
+                <tr><td>&nbsp;</td><td class="n"></td></tr>
+                <tr><td>&nbsp;</td><td class="n"></td></tr>
+                <tr class="total"><td>Total</td><td class="n">25,115.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel stmt" role="tabpanel" id="p-rp" aria-labelledby="t-rp" hidden>
+        <header><p class="org">New Life Savings &amp; Credit Sangam</p><h3>Receipts and payments account for the year ended 31 March</h3></header>
+        <div class="tbl-wrap">
+          <table class="fin rp">
+            <thead><tr><th>Receipts</th><th class="n">₹</th><th>Payments</th><th class="n">₹</th></tr></thead>
+            <tbody>
+              <tr><td>Opening cash and bank</td><td class="n">0.00</td><td>Loans given to members</td><td class="n">2,90,000.00</td></tr>
+              <tr><td>Members' savings</td><td class="n">36,000.00</td><td>Bank loan repaid (principal)</td><td class="n">37,590.00</td></tr>
+              <tr><td>Membership fees</td><td class="n">1,500.00</td><td>Bank loan interest paid</td><td class="n">11,720.00</td></tr>
+              <tr><td>Revolving fund received</td><td class="n">15,000.00</td><td>Stationery, audit, travel</td><td class="n">1,250.00</td></tr>
+              <tr><td>Bank loan received</td><td class="n">2,00,000.00</td><td></td><td class="n"></td></tr>
+              <tr><td>Loan repayments (principal)</td><td class="n">81,360.00</td><td></td><td class="n"></td></tr>
+              <tr><td>Interest on member loans</td><td class="n">22,860.00</td><td></td><td class="n"></td></tr>
+              <tr><td>Fines and penalties</td><td class="n">340.00</td><td></td><td class="n"></td></tr>
+              <tr><td>Bank interest</td><td class="n">415.00</td><td>Closing bank balance</td><td class="n">15,915.00</td></tr>
+              <tr><td></td><td class="n"></td><td>Closing cash in hand</td><td class="n">1,000.00</td></tr>
+              <tr class="total"><td>Total</td><td class="n">3,57,475.00</td><td>Total</td><td class="n">3,57,475.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tabpanel stmt" role="tabpanel" id="p-lp" aria-labelledby="t-lp" hidden>
+        <header><p class="org">New Life Savings &amp; Credit Sangam</p><h3>Loan portfolio and asset classification as at 31 March</h3></header>
+        <div class="pf-bar" role="img" aria-label="95.2% standard, 2.4% overdue, 2.4% special watch, 0% non-performing"><span style="width:95.2%"></span><span style="width:2.4%"></span><span style="width:2.4%"></span></div>
+        <div class="tbl-wrap">
+          <table class="fin">
+            <thead><tr><th>Classification</th><th class="n">Loans</th><th class="n">Outstanding ₹</th><th class="n">Share</th><th class="n">Provision ₹</th></tr></thead>
+            <tbody>
+              <tr><td><span class="chip ok">Standard</span></td><td class="n">12</td><td class="n">1,98,630.00</td><td class="n">95.2%</td><td class="n">0.00</td></tr>
+              <tr><td><span class="chip warn">Overdue 1–30 days</span></td><td class="n">1</td><td class="n">5,000.00</td><td class="n">2.4%</td><td class="n">0.00</td></tr>
+              <tr><td><span class="chip warn">Special watch 31–90 days</span></td><td class="n">1</td><td class="n">5,010.00</td><td class="n">2.4%</td><td class="n">0.00</td></tr>
+              <tr><td><span class="chip bad">Non-performing &gt; 90 days</span></td><td class="n">0</td><td class="n">0.00</td><td class="n">0.0%</td><td class="n">0.00</td></tr>
+              <tr class="total"><td>Total</td><td class="n">14</td><td class="n">2,08,640.00</td><td class="n">100.0%</td><td class="n">0.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tbl-wrap">
+          <table class="fin">
+            <thead><tr><th>Movement in loans to members</th><th class="n">₹</th></tr></thead>
+            <tbody>
+              <tr><td>Opening balance</td><td class="n">0.00</td></tr>
+              <tr><td>Add: loans disbursed during the year</td><td class="n">2,90,000.00</td></tr>
+              <tr><td>Less: principal repaid during the year</td><td class="n">81,360.00</td></tr>
+              <tr><td>Less: loans written off</td><td class="n">0.00</td></tr>
+              <tr class="total"><td>Closing balance</td><td class="n">2,08,640.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tabpanel stmt" role="tabpanel" id="p-br" aria-labelledby="t-br" hidden>
+        <header><p class="org">New Life Savings &amp; Credit Sangam</p><h3>Bank reconciliation statement as at 31 March</h3></header>
+        <div class="tbl-wrap">
+          <table class="fin">
+            <thead><tr><th>Particulars</th><th class="n">₹</th></tr></thead>
+            <tbody>
+              <tr><td>Balance as per bank passbook</td><td class="n">16,415.00</td></tr>
+              <tr><td>Less: cheque issued but not yet presented (audit fee, cheque no. <span class="ph">[000000]</span>)</td><td class="n">(500.00)</td></tr>
+              <tr><td>Add: deposits made but not yet credited by bank</td><td class="n">0.00</td></tr>
+              <tr class="total"><td>Balance as per cash book (bank column)</td><td class="n">15,915.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Prepared by the Treasurer, checked by the internal audit committee, and signed by two office bearers every month.</p>
+      </div>
+
+      <div class="cards2">
+        <article class="panel">
+          <h3>Bank account details</h3>
+          <dl class="kv">
+            <div><dt>Account name</dt><dd>New Life Savings &amp; Credit Sangam</dd></div>
+            <div><dt>Bank and branch</dt><dd><span class="ph">[Bank name, Branch]</span></dd></div>
+            <div><dt>Account type</dt><dd>Savings (group account)</dd></div>
+            <div><dt>Account number</dt><dd class="mono"><span class="ph">[XXXX XXXX 1234]</span></dd></div>
+            <div><dt>IFSC</dt><dd class="mono"><span class="ph">[XXXX0000000]</span></dd></div>
+            <div><dt>Operated by</dt><dd>Any two of President, Secretary, Treasurer</dd></div>
+          </dl>
+        </article>
+        <article class="panel">
+          <h3>Audit and grading</h3>
+          <dl class="kv">
+            <div><dt>Last audit</dt><dd><span class="ph">[Date]</span></dd></div>
+            <div><dt>Auditor</dt><dd><span class="ph">[Name / firm]</span></dd></div>
+            <div><dt>Audit opinion</dt><dd><span class="ph">[e.g. Books found in order]</span></dd></div>
+            <div><dt>Bank grading</dt><dd><span class="ph">[Grade, date]</span></dd></div>
+            <div><dt>Next annual meeting</dt><dd><span class="ph">[April date]</span></dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARGES & GRIEVANCE -->
+  <section id="charges" class="sec alt">
+    <div class="wrap">
+      <div class="cards2 top">
+        <div class="stack">
+          <div class="sec-head">
+            <p class="eyebrow">Schedule of charges</p>
+            <h2>Every fee, in one place</h2>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Item</th><th class="n">Charge</th></tr></thead>
+              <tbody>
+                <tr><td>Membership fee (one time)</td><td class="n">₹100</td></tr>
+                <tr><td>Late monthly saving</td><td class="n">₹10 / month</td></tr>
+                <tr><td>Late loan instalment</td><td class="n">₹10 / week</td></tr>
+                <tr><td>Absence from meeting without notice</td><td class="n">₹20</td></tr>
+                <tr><td>Duplicate passbook</td><td class="n">₹20</td></tr>
+                <tr><td>Processing fee, internal loans</td><td class="n">Nil</td></tr>
+                <tr><td>Processing fee, bank-linkage loans</td><td class="n">As charged by bank</td></tr>
+                <tr><td>Pre-closure of any loan</td><td class="n">Nil</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">All fines are sangam income and shown in the income and expenditure account.</p>
+        </div>
+        <div class="stack">
+          <div class="sec-head">
+            <p class="eyebrow">Grievance redressal</p>
+            <h2>If something is not right</h2>
+          </div>
+          <ol class="levels">
+            <li><strong>Office bearers</strong><span>Raise it with the President or Secretary. Reply within 7 days.</span></li>
+            <li><strong>General meeting</strong><span>If not settled, it is placed before all members at the next monthly meeting and recorded in the minutes.</span></li>
+            <li><strong>Block coordinator or bank branch</strong><span>For unresolved issues: <span class="ph">[Block office / branch manager, phone]</span>.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICES -->
+  <section id="notices" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Notice board</p>
+        <h2>Announcements</h2>
+      </div>
+      <ul class="notices">
+        <li><time class="mono"><span class="ph">[Date]</span></time><div><strong>Monthly meeting</strong><p>Savings collection, loan instalments and new loan applications. Please bring your passbook.</p></div><span class="chip ok">Meeting</span></li>
+        <li><time class="mono">1 Apr 2026</time><div><strong>Loan rates for the year</strong><p>Rates for 2026–27 are as shown in the loan table. No change from last year.</p></div><span class="chip muted">Rates</span></li>
+        <li><time class="mono"><span class="ph">[Date]</span></time><div><strong>Annual general meeting</strong><p>Adoption of audited accounts, share of surplus and election of office bearers.</p></div><span class="chip warn">AGM</span></li>
+      </ul>
+      <p class="note">Edit these notices in <span class="mono">index.html</span> whenever there is news.</p>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Membership</p>
+        <h2>How to join New Life Sangam</h2>
+        <p>Membership is open to residents of the village aged 18 to 60, one member per family.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Meet an office bearer</strong><span>Tell the President or Secretary you want to join. Bring your Aadhaar card.</span></li>
+        <li><strong>Attend a meeting</strong><span>Your name is proposed at the monthly meeting and the members decide.</span></li>
+        <li><strong>Pay the entry fee</strong><span>One-time membership fee of ₹100, plus your first month's saving of ₹200.</span></li>
+        <li><strong>Get your passbook</strong><span>Your passbook is opened and signed the same day. Savings start that month.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec">
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Frequently asked</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Is New Life Sangam a bank?</summary><p>No. New Life is a community savings and credit group. It is not a bank or a finance company registered with the RBI. Members' savings are kept in the sangam's account with a scheduled bank, and loans are given only to members.</p></details>
+        <details><summary>Is my saving safe?</summary><p>Savings are deposited in the sangam's bank account within 3 days of each meeting. Cash in hand never exceeds ₹2,000. Withdrawals need two signatures, and the books are audited every year.</p></details>
+        <details><summary>How is interest calculated?</summary><p>On the reducing balance. Each month, interest is charged only on the loan amount still unpaid. Use the EMI calculator to see your instalment and the full schedule.</p></details>
+        <details><summary>Can I repay early?</summary><p>Yes. There is no pre-closure charge. You pay only the interest up to the date you repay.</p></details>
+        <details><summary>Can I take a second loan?</summary><p>Yes, once the earlier loan is fully repaid, or at least half repaid with no overdue instalment, subject to approval at the meeting.</p></details>
+        <details><summary>What happens when I leave the sangam?</summary><p>Your savings and share of surplus are returned after any loan you owe is cleared. This is approved at a meeting and written in the minutes.</p></details>
+        <details><summary>Who can see the accounts?</summary><p>Every member can see all registers at any meeting. Audited statements are read out at the annual general meeting and published on this site.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Visit us at the monthly meeting</h2>
+        <p>Every month on the 5th at 10:00 AM, at the <span class="ph">[meeting place, e.g. village community hall]</span>.</p>
+      </div>
+      <dl class="kv contact-kv">
+        <div><dt>Address</dt><dd><span class="ph">[Village, Block, District, Tamil Nadu – PIN]</span></dd></div>
+        <div><dt>President</dt><dd><span class="ph">[Name]</span> · <span class="mono"><span class="ph">[Phone]</span></span></dd></div>
+        <div><dt>Secretary</dt><dd><span class="ph">[Name]</span> · <span class="mono"><span class="ph">[Phone]</span></span></dd></div>
+        <div><dt>Email</dt><dd><span class="ph">[email address]</span></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <strong>New Life Savings &amp; Credit Sangam</strong>
+      <span>Reg. No. <span class="ph">[to be filled]</span></span>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#loans">Loan rates</a>
+      <a href="#tools">Calculators</a>
+      <a href="#accounts">Financial statements</a>
+      <a href="#charges">Schedule of charges</a>
+      <a href="#charges">Grievance redressal</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="fine">New Life Sangam is a community savings and credit group under the SHG–Bank Linkage Programme. It is not a bank, is not regulated by the RBI, and does not accept deposits from the public. Loans are given only to members.</p>
+    <p class="fine">© <span id="year">2026</span> New Life Sangam</p>
+  </div>
+</footer>
+<!--BODY-END-->
+<script src="script.js"></script>
+</body>
+</html>
